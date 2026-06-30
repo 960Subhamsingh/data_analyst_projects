@@ -49,6 +49,10 @@ A donut plot offers an alternative representation of attrition rates based on ed
 
 ![dashboard-animation](<./Demo GIF.gif>)
 
+
+![dashboard-animation](<./HR data.GIF>) 
+
+
 📊 Tableau project - An interactive HR Analytics Dashboard! 🚀
 
 ## Objective
